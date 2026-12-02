@@ -36,7 +36,7 @@ rg -i "script step|run as|success codes" references/kb/INDEX.md references/kb/ar
 - Read the matching Scanners, Groups, Reports, Custom fields, and Variables articles.
 - Separate live runtime conditions from inventory data collected by the agent or a scanner.
 - Return compact, stable scanner data that can be filtered or reported; avoid decorative console output.
-- Verify the supported operators, data types, refresh behavior, and permissions in the local docs.
+- Verify the supported operators, data types, refresh behavior, and permissions in official documentation.
 
 ### Diagnose deployments or agents
 
