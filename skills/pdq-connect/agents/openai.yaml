@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDQ Connect"
+  short_description: "Administer and automate PDQ Connect safely"
+  default_prompt: "Use $pdq-connect to create or troubleshoot a PDQ Connect package, script, scanner, group, report, automation, API integration, or agent workflow."
